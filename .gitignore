@@ -16,3 +16,4 @@ local.properties
 /.idea/
 /.vscode/
 /context.md
+*.apk
