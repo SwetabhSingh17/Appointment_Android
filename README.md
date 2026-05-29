@@ -1,4 +1,4 @@
-# Healing Mind Neuro-Psychiatry Clinic App
+# Clinic Appointment Management App
 
 A modern, offline-first Android application designed specifically for clinic receptionists to streamline patient bookings, schedule coordination, and visit logs. It features a premium, interactive **Glass Contrast** user interface using Material 3 and Jetpack Compose.
 
@@ -6,7 +6,7 @@ A modern, offline-first Android application designed specifically for clinic rec
 
 ## ⚠️ Clinic Branding & Customization Disclaimer
 
-The app is pre-configured with the branding **Healing Mind Neuro-Psychiatry Clinic**. If you need to rename the clinic or change the app branding for a different client/location, please follow these steps:
+The app is pre-configured with the branding **Healing Mind Neuro-Psychiatry Clinic** as a reference implementation. If you need to rename the clinic or change the app branding for a different client/location, please follow these steps:
 
 1. **Change the App Launcher Name**:
    Open [strings.xml](file:///Users/swetabhsingh/Developer/Appointment_Android/app/src/main/res/values/strings.xml) and edit the `app_name` string resource:
